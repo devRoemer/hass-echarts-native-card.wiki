@@ -8,6 +8,10 @@ echarts:
     - type: slider   # a slider below the chart, if you like
 ```
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/temperature-humidity-zoom-dark.png"><img alt="Temperature and humidity on two axes with a zoom slider" src="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/temperature-humidity-zoom-light.png" width="480"></picture>
+
+*Temperature and humidity on two axes, with zoom ([YAML](https://github.com/devRoemer/hass-echarts-native-card/blob/main/examples/temperature-humidity-zoom.yaml))*
+
 A toolbox appears in the top right: zoom into a selection, undo, zoom in, zoom out, reset, and download. Zoom in and
 out keep the middle of the window; zooming out stops at the end of the span and grows into the past.
 
