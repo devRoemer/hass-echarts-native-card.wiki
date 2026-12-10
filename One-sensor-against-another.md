@@ -25,4 +25,8 @@ echarts:
 The x-axis becomes a value axis with the unit of the x sensor, and the tooltip shows both values and the day. Series
 types `scatter`, `effectScatter` and `line` take x values; a chart with x values cannot also show time series.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/cop-over-outdoor-temperature-dark.png"><img alt="Scatter of daily COP over daily outdoor temperature" src="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/cop-over-outdoor-temperature-light.png" width="480"></picture>
+
+*Daily heat pump COP over the daily outdoor temperature, 60 days ([YAML](https://github.com/devRoemer/hass-echarts-native-card/blob/main/examples/cop-over-outdoor-temperature.yaml))*
+
 A complete card with this is the [COP over outdoor temperature example](https://github.com/devRoemer/hass-echarts-native-card/blob/main/examples/cop-over-outdoor-temperature.yaml).
