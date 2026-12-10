@@ -1,5 +1,11 @@
 Without `group`, the card draws every value (long series are thinned out to about two points per pixel, keeping the
-peaks). `group` combines the values into intervals, e.g. one value per 15 minutes or per day. Which `func` fits?
+peaks). `group` combines the values into intervals, e.g. one value per 15 minutes or per day.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/pv-strings-stacked-dark.png"><img alt="Stacked bars of two PV strings, one bar per hour" src="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/pv-strings-stacked-light.png" width="480"></picture>
+
+*Two PV strings grouped into hourly averages (`every: 1h`, `func: avg`), stacked ([YAML](https://github.com/devRoemer/hass-echarts-native-card/blob/main/examples/pv-strings-stacked.yaml))*
+
+Which `func` fits?
 
 | Data | `func` | Why |
 |---|---|---|
