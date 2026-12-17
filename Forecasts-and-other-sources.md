@@ -19,7 +19,9 @@ echarts:
 ```
 
 Forecasts lie in the future, so the span has to reach there: `{start: hour, duration: 48h}` starts at the current
-hour. A state source updates with the entity; a service is called every 15 minutes (`refresh` changes that).
+hour. A state source updates with the entity; a service is called every 15 minutes (`refresh` changes that). Series and cards that call the same service with the same
+`service_data` and target within 10 seconds share one call, and each `map` gets its own copy of the response: three
+series that map parts of one forecast cost one call.
 
 <table>
 <tr><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/weather-forecast-dark.png"><img alt="Temperature forecast for 48 hours" src="https://raw.githubusercontent.com/devRoemer/hass-echarts-native-card/main/docs/images/examples/weather-forecast-light.png" width="400"></picture><br><a href="https://github.com/devRoemer/hass-echarts-native-card/blob/main/examples/weather-forecast.yaml">Weather forecast</a>: <code>source: service</code></td>
