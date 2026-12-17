@@ -26,7 +26,7 @@ Options of a data reference:
 | `refresh` | only for `source: service`: how often to call it, e.g. `1h`; `manual` calls it once | `15m` |
 | `transform` | `"EVAL:(x) => x / 1000"`, gets the value (number or text) and the time it is shown at (after `offset`) | – |
 | `offset` | shift in time, e.g. `-1d` to compare with yesterday ([durations](Durations)) | – |
-| `fill` | for unavailable/unknown: `null` (gap), `last` (keep the last value), `zero` | `null` |
+| `fill` | for unavailable/unknown: `null` (gap), `last` (keep the last value), `zero` | `last` for history (`source: history`/`auto`, attributes); `null` for `statistics`, `state` and `service` (a `map` may return null on purpose). Since 1.8.0; set `fill: null` for gaps |
 
 `group: {func: raw}` draws every value without thinning out. Options that every entity of a card shares can go into
 the card option `defaults` ([card options](Card-options)).
