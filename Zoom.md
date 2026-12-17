@@ -22,3 +22,5 @@ out keep the middle of the window; zooming out stops at the end of the span and 
 - The chart never reaches past the end of the span, so zooming out grows into the past, not into the future.
 - Live data keeps coming while zoomed. **Reset** goes back to the span, which rolls on again.
 - `group` stays as configured; bars of one hour stay one hour wide at every zoom level.
+- With several grids over time (e.g. a temperature above and window states below), a `dataZoom` without
+  `xAxisIndex` moves all of them together.
