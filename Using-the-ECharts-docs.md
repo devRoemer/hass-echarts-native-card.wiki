@@ -48,7 +48,7 @@ Where to look for common wishes:
 | a fixed y range or no y-axis | [`yAxis.min`, `yAxis.max`, `yAxis.show`](https://echarts.apache.org/en/option.html#yAxis) |
 | a second y-axis | `yAxis` as a list, and `yAxisIndex: 1` on the series that use the second one |
 | no legend, or the legend somewhere else | [`legend.show`, `legend.top`, `legend.left`](https://echarts.apache.org/en/option.html#legend) |
-| the values written on the chart | [`label.show`](https://echarts.apache.org/en/option.html#series-bar.label) on the series |
+| the values written on the chart | [`label.show`](https://echarts.apache.org/en/option.html#series-bar.label) on the series; the card formats them like Home Assistant (no formatter needed) |
 | narrower bars, rounded corners | [`barWidth`](https://echarts.apache.org/en/option.html#series-bar.barWidth), [`itemStyle.borderRadius`](https://echarts.apache.org/en/option.html#series-bar.itemStyle.borderRadius) |
 | bars on top of each other | the same [`stack`](https://echarts.apache.org/en/option.html#series-bar.stack) name on each series |
 | a horizontal line (setpoint, limit) | [`markLine`](https://echarts.apache.org/en/option.html#series-line.markLine) on a series |
